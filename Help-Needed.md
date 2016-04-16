@@ -1,14 +1,18 @@
 Things I could use help with;
 
+### Art
 * Alternate theme(s) with different font & colors
 * Image of classic monitor for showing screenshots inside.
-* New Favorites, Network and Volume icons
+* New Favorite, Network and Volume icons
 * Application Icon
 
+### Packaging
 * Autobooting Raspian image for Raspberry PI
 * Valid Debian packages
+* OSX dpk package
+* Windows installer?
 
+### Code
 * Visual Studio Port
 * Link Chipmachine against Angle on Windows
-* Android User Interface coding
-
+* User Interface design for Android Port
