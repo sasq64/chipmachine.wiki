@@ -5,3 +5,5 @@
 * You can start chipmachine in _telnet_ mode with the `-X` argument. Now you can telnet to port _12345_ for a simple graphical text interface. You can connect several peers, and it even works from a C=64!
 * You can press **CTRL-D** to copy the current song to your `Downloads` directory.
 * There are several _shuffle_ commands that creates random playlists from a given composer, given collection, given format etc. Check the command screen.
+* For available shoutcast radio stations (like Scenesat) search for _SHOUTCAST_.
+* The scroll text will show relevant meta data; _STIL info_ for HVSC songs, _Comments_ for MP3s, _RSS meta data_ for Podcasts, _Instrument names_ for MODS etc.
